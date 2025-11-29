@@ -84,7 +84,7 @@ class PaymentsPage(tk.Frame):
         left_frame.pack(side='left')
         
         tk.Button(
-            left_frame, text='💰 Process Payment', bg=SUCCESS, fg='white',
+            left_frame, text='Process Payment', bg=SUCCESS, fg='white',
             font=BODY_FONT, command=self.process_payment_dialog
         ).pack(side='left', padx=(0, 10))
         
@@ -94,7 +94,7 @@ class PaymentsPage(tk.Frame):
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            left_frame, text='📧 Email Receipt', bg='#fd79a8', fg='white',
+            left_frame, text='Email Receipt', bg='#fd79a8', fg='white',
             font=BODY_FONT, command=self.email_receipt_dialog
         ).pack(side='left', padx=(0, 10))
         
@@ -122,7 +122,7 @@ class PaymentsPage(tk.Frame):
         right_frame.pack(side='right')
         
         tk.Button(
-            right_frame, text='🔄 Refresh', bg=ACCENT, fg='white',
+            right_frame, text='Refresh', bg=ACCENT, fg='white',
             font=BODY_FONT, command=self.refresh
         ).pack(side='right')
     

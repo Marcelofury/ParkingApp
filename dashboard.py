@@ -58,28 +58,28 @@ class DashboardView(tk.Frame):
         
         # Quick park button
         quick_park_btn = tk.Button(
-            buttons_frame, text='🚗 Quick Park', bg=SUCCESS, fg='white',
+            buttons_frame, text='Quick Park', bg=SUCCESS, fg='white',
             font=BODY_FONT, command=self.quick_park, cursor='hand2'
         )
         quick_park_btn.grid(row=0, column=0, padx=5)
         
         # Exit vehicle button
         exit_btn = tk.Button(
-            buttons_frame, text='🚪 Exit Vehicle', bg='#ff6b6b', fg='white',
+            buttons_frame, text='Exit Vehicle', bg='#ff6b6b', fg='white',
             font=BODY_FONT, command=self.exit_vehicle, cursor='hand2'
         )
         exit_btn.grid(row=0, column=1, padx=5)
         
         # Payments button
         payments_btn = tk.Button(
-            buttons_frame, text='💳 Payments', bg='#4ecdc4', fg='white',
+            buttons_frame, text='Payments', bg='#4ecdc4', fg='white',
             font=BODY_FONT, command=lambda: self.controller.show_page('PaymentsPage'), cursor='hand2'
         )
         payments_btn.grid(row=0, column=2, padx=5)
         
         # Logout button
         logout_btn = tk.Button(
-            buttons_frame, text='🔓 Logout', bg='#95a5a6', fg='white',
+            buttons_frame, text='Logout', bg='#95a5a6', fg='white',
             font=BODY_FONT, command=self.do_logout, cursor='hand2'
         )
         logout_btn.grid(row=0, column=3, padx=5)
@@ -129,12 +129,12 @@ class DashboardView(tk.Frame):
         
         # Current parked card
         self.stat_cards['parked_count'] = self.create_stat_card(
-            stats_frame, '🚗 Parked Now', '0', '#ff9f43', 0, 3
+            stats_frame, 'Parked Now', '0', '#ff9f43', 0, 3
         )
         
         # Today's revenue card
         self.stat_cards['today_revenue'] = self.create_stat_card(
-            stats_frame, '💰 Today\'s Revenue', '$0.00', '#00b894', 0, 4
+            stats_frame, 'Today\'s Revenue', '$0.00', '#00b894', 0, 4
         )
     
     def create_stat_card(self, parent, title, value, color, row, col):
@@ -179,7 +179,7 @@ class DashboardView(tk.Frame):
         
         # Refresh button
         refresh_btn = tk.Button(
-            search_frame, text='🔄 Refresh', bg=ACCENT, fg='white',
+            search_frame, text='Refresh', bg=ACCENT, fg='white',
             font=BODY_FONT, command=self.refresh, cursor='hand2'
         )
         refresh_btn.grid(row=0, column=4)
@@ -192,7 +192,7 @@ class DashboardView(tk.Frame):
         records_frame.grid_columnconfigure(0, weight=1)
         
         # Section title
-        tk.Label(records_frame, text='🚗 Vehicle Records', bg=BG, font=('Segoe UI', 14, 'bold')).grid(
+        tk.Label(records_frame, text='Vehicle Records', bg=BG, font=('Segoe UI', 14, 'bold')).grid(
             row=0, column=0, sticky='w', pady=(0, 10)
         )
         
@@ -242,12 +242,12 @@ class DashboardView(tk.Frame):
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            actions_frame, text='📊 Export Report', bg='#a29bfe', fg='white',
+            actions_frame, text='Export Report', bg='#a29bfe', fg='white',
             font=BODY_FONT, command=self.export_report, cursor='hand2'
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            actions_frame, text='📧 Email Receipt', bg='#fd79a8', fg='white',
+            actions_frame, text='Email Receipt', bg='#fd79a8', fg='white',
             font=BODY_FONT, command=self.email_receipt, cursor='hand2'
         ).pack(side='left')
     

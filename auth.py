@@ -21,7 +21,7 @@ class AppController:
     
     def __init__(self):
         self.root = tk.Tk()
-        self.root.title("🚗 Parking Management System - Login")
+        self.root.title("Parking Management System - Login")
         self.root.geometry(f"{app_config.get('ui.window_width', 1000)}x{app_config.get('ui.window_height', 700)}")
         self.root.configure(bg=BG)
         self.root.resizable(True, True)
@@ -227,7 +227,7 @@ class LoginView(tk.Frame):
             widget.destroy()
             
         # Large title at the top
-        main_title = tk.Label(self, text='🚗 PARKING MANAGEMENT SYSTEM 🚗', 
+        main_title = tk.Label(self, text='PARKING MANAGEMENT SYSTEM', 
                              font=('Segoe UI', 24, 'bold'), bg=BG, fg=ACCENT)
         main_title.pack(pady=(50, 20))
         
@@ -248,7 +248,7 @@ class LoginView(tk.Frame):
         card.place(relx=0.5, rely=0.5, anchor='center')
         
         # Title
-        title_label = tk.Label(card, text='🔐 LOGIN', font=('Segoe UI', 20, 'bold'), bg='white', fg=ACCENT)
+        title_label = tk.Label(card, text='LOGIN', font=('Segoe UI', 20, 'bold'), bg='white', fg=ACCENT)
         title_label.pack(pady=(0, 30))
         
         # Username field
@@ -273,7 +273,7 @@ class LoginView(tk.Frame):
         
         # Login button - much larger
         login_btn = tk.Button(
-            card, text='🔐 LOGIN', bg='#2ecc71', fg='white', width=20, height=2,
+            card, text='LOGIN', bg='#2ecc71', fg='white', width=20, height=2,
             font=('Segoe UI', 14, 'bold'), command=self.do_login, cursor='hand2',
             relief='raised', bd=3
         )
@@ -281,7 +281,7 @@ class LoginView(tk.Frame):
         
         # Register button
         register_btn = tk.Button(
-            card, text='📝 Create Account', bg='#3498db', fg='white', width=20,
+            card, text='Create Account', bg='#3498db', fg='white', width=20,
             font=('Segoe UI', 12), command=lambda: self.controller.show_page('RegisterPage'), cursor='hand2',
             relief='raised', bd=2
         )

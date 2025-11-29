@@ -4,7 +4,7 @@
 
 A comprehensive desktop application for managing parking facilities with advanced features including payment processing, receipt generation, email notifications, and detailed reporting.
 
-## 🚀 Features
+## Features
 
 ### Core Functionality
 - **User Authentication**: Secure login/registration with role-based access
@@ -22,7 +22,7 @@ A comprehensive desktop application for managing parking facilities with advance
 - **Data Validation**: Comprehensive input validation and error handling
 - **Logging System**: Detailed application logging with rotation
 
-## 🏗️ Architecture
+## Architecture
 
 ### Project Structure
 ```
@@ -61,7 +61,7 @@ ParkingApp/
 - **Security**: Password hashing, input validation
 - **Logging**: Rotating file handlers
 
-## 📋 Requirements
+## Requirements
 
 ### System Requirements
 - Python 3.8 or higher
@@ -85,7 +85,7 @@ ParkingApp/
 pip install reportlab pandas openpyxl psutil
 ```
 
-## 🚀 Installation
+## Installation
 
 ### Quick Start (Basic Features)
 1. Clone or download the project
@@ -114,7 +114,7 @@ On first launch, the application will automatically:
   - **Username**: admin
   - **Password**: admin123
 
-## 🎯 Usage Guide
+## Usage Guide
 
 ### For Users
 
@@ -162,7 +162,7 @@ On first launch, the application will automatically:
 - **Real-time Statistics**: Revenue tracking, usage patterns
 - **System Monitoring**: Performance metrics, error tracking
 
-## ⚙️ Configuration
+## Configuration
 
 ### Config File (config.json)
 The application uses a comprehensive configuration system:
@@ -200,7 +200,7 @@ For email functionality:
 2. For Gmail: Use app-specific passwords
 3. Test connection using the built-in test feature
 
-## 🔐 Security Features
+## Security Features
 
 ### Authentication
 - Password hashing using SHA-256
@@ -214,7 +214,7 @@ For email functionality:
 - Secure database operations
 - Configuration file protection
 
-## 📊 Database Schema
+## Database Schema
 
 ### Tables Overview
 - **users**: User accounts with roles and authentication
@@ -229,7 +229,7 @@ For email functionality:
 - Soft deletes for users
 - Transaction support
 
-## 🔧 Keyboard Shortcuts
+## Keyboard Shortcuts
 
 - `Ctrl+L`: Go to Login page
 - `Ctrl+R` / `F5`: Refresh current page
@@ -237,7 +237,7 @@ For email functionality:
 - `Escape`: Clear current form/Cancel operation
 - `Enter`: Submit current form
 
-## 📝 Logging
+## Logging
 
 ### Log Levels
 - **INFO**: Normal operations, user actions
@@ -305,7 +305,7 @@ python -m unittest discover tests/
 4. Add tests for new features
 5. Submit pull request
 
-## 📈 Performance
+## Performance
 
 ### Optimization Features
 - Database indexing on frequently queried columns
@@ -319,11 +319,11 @@ python -m unittest discover tests/
 - Paginated data display
 - Background processing for reports
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🤝 Support
+## Support
 
 ### Getting Help
 1. Check the troubleshooting section
@@ -338,7 +338,7 @@ Submit feature requests with:
 - Expected behavior
 - Screenshots if applicable
 
-## 🔄 Updates and Maintenance
+## Updates and Maintenance
 
 ### Regular Maintenance
 - Monitor log files for errors
@@ -354,8 +354,6 @@ Submit feature requests with:
 
 ---
 
-## 📞 Contact
+## Contact
 
 For technical support or questions about the Smart Parking Management System, please refer to the documentation or create an issue in the project repository.
-
-**Happy Parking! 🚗**

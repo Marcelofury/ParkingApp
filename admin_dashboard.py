@@ -44,7 +44,7 @@ class AdminDashboard(tk.Frame):
         
         # Title
         title_label = tk.Label(
-            header_frame, text='🛠️ Admin Dashboard', font=('Segoe UI', 18, 'bold'),
+            header_frame, text='Admin Dashboard', font=('Segoe UI', 18, 'bold'),
             bg='#e74c3c', fg='white'
         )
         title_label.grid(row=0, column=0, padx=20, pady=20, sticky='w')
@@ -54,7 +54,7 @@ class AdminDashboard(tk.Frame):
         buttons_frame.grid(row=0, column=1, padx=20, pady=20, sticky='e')
         
         tk.Button(
-            buttons_frame, text='📊 Dashboard', bg='#3498db', fg='white',
+            buttons_frame, text='Dashboard', bg='#3498db', fg='white',
             font=BODY_FONT, command=lambda: self.controller.show_page('DashboardPage')
         ).grid(row=0, column=0, padx=5)
         
@@ -80,7 +80,7 @@ class AdminDashboard(tk.Frame):
     def create_overview_tab(self):
         """Create overview/statistics tab"""
         overview_frame = tk.Frame(self.notebook, bg=BG)
-        self.notebook.add(overview_frame, text='📈 Overview')
+        self.notebook.add(overview_frame, text='Overview')
         
         overview_frame.grid_rowconfigure(1, weight=1)
         overview_frame.grid_columnconfigure(0, weight=1)
@@ -101,10 +101,10 @@ class AdminDashboard(tk.Frame):
             stats_frame, '🏁 Total Slots', '0', '#e74c3c', 0, 1
         )
         self.overview_stats['revenue'] = self.create_admin_stat_card(
-            stats_frame, '💰 Total Revenue', '$0', '#27ae60', 0, 2
+            stats_frame, 'Total Revenue', '$0', '#27ae60', 0, 2
         )
         self.overview_stats['transactions'] = self.create_admin_stat_card(
-            stats_frame, '💳 Transactions', '0', '#f39c12', 0, 3
+            stats_frame, 'Transactions', '0', '#f39c12', 0, 3
         )
         
         # Charts frame
@@ -169,17 +169,17 @@ class AdminDashboard(tk.Frame):
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            controls_frame, text='✏️ Edit User', bg=ACCENT, fg='white',
+            controls_frame, text='Edit User', bg=ACCENT, fg='white',
             font=BODY_FONT, command=self.edit_user
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            controls_frame, text='🗑️ Delete User', bg=ERROR, fg='white',
+            controls_frame, text='Delete User', bg=ERROR, fg='white',
             font=BODY_FONT, command=self.delete_user
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            controls_frame, text='🔄 Refresh', bg='#6c5ce7', fg='white',
+            controls_frame, text='Refresh', bg='#6c5ce7', fg='white',
             font=BODY_FONT, command=self.refresh_users
         ).pack(side='right')
         
@@ -220,17 +220,17 @@ class AdminDashboard(tk.Frame):
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            controls_frame, text='✏️ Edit Slot', bg=ACCENT, fg='white',
+            controls_frame, text='Edit Slot', bg=ACCENT, fg='white',
             font=BODY_FONT, command=self.edit_slot
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            controls_frame, text='🗑️ Delete Slot', bg=ERROR, fg='white',
+            controls_frame, text='Delete Slot', bg=ERROR, fg='white',
             font=BODY_FONT, command=self.delete_slot
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            controls_frame, text='🔄 Refresh', bg='#6c5ce7', fg='white',
+            controls_frame, text='Refresh', bg='#6c5ce7', fg='white',
             font=BODY_FONT, command=self.refresh_slots
         ).pack(side='right')
         
@@ -256,7 +256,7 @@ class AdminDashboard(tk.Frame):
     def create_payments_tab(self):
         """Create payments management tab"""
         payments_frame = tk.Frame(self.notebook, bg=BG)
-        self.notebook.add(payments_frame, text='💳 Payments')
+        self.notebook.add(payments_frame, text='Payments')
         
         payments_frame.grid_rowconfigure(1, weight=1)
         payments_frame.grid_columnconfigure(0, weight=1)
@@ -266,17 +266,17 @@ class AdminDashboard(tk.Frame):
         controls_frame.grid(row=0, column=0, sticky='ew', padx=20, pady=10)
         
         tk.Button(
-            controls_frame, text='📊 Payment Stats', bg='#00b894', fg='white',
+            controls_frame, text='Payment Stats', bg='#00b894', fg='white',
             font=BODY_FONT, command=self.show_payment_stats
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            controls_frame, text='📋 Export Payments', bg='#fdcb6e', fg='white',
+            controls_frame, text='Export Payments', bg='#fdcb6e', fg='white',
             font=BODY_FONT, command=self.export_payments
         ).pack(side='left', padx=(0, 10))
         
         tk.Button(
-            controls_frame, text='🔄 Refresh', bg='#6c5ce7', fg='white',
+            controls_frame, text='Refresh', bg='#6c5ce7', fg='white',
             font=BODY_FONT, command=self.refresh_payments
         ).pack(side='right')
         
@@ -302,7 +302,7 @@ class AdminDashboard(tk.Frame):
     def create_reports_tab(self):
         """Create reports tab"""
         reports_frame = tk.Frame(self.notebook, bg=BG)
-        self.notebook.add(reports_frame, text='📊 Reports')
+        self.notebook.add(reports_frame, text='Reports')
         
         # Reports grid
         reports_frame.grid_rowconfigure(1, weight=1)
@@ -314,17 +314,17 @@ class AdminDashboard(tk.Frame):
         pdf_frame.grid(row=0, column=0, sticky='nsew', padx=(20, 10), pady=20)
         
         tk.Button(
-            pdf_frame, text='📄 Parking Report', bg='#e17055', fg='white',
+            pdf_frame, text='Parking Report', bg='#e17055', fg='white',
             font=BODY_FONT, command=self.generate_parking_report_pdf, width=20
         ).pack(pady=10)
         
         tk.Button(
-            pdf_frame, text='📄 Daily Summary', bg='#e17055', fg='white',
+            pdf_frame, text='Daily Summary', bg='#e17055', fg='white',
             font=BODY_FONT, command=self.generate_daily_summary_pdf, width=20
         ).pack(pady=5)
         
         tk.Button(
-            pdf_frame, text='📄 Monthly Report', bg='#e17055', fg='white',
+            pdf_frame, text='Monthly Report', bg='#e17055', fg='white',
             font=BODY_FONT, command=self.generate_monthly_report_pdf, width=20
         ).pack(pady=5)
         
@@ -434,7 +434,7 @@ class AdminDashboard(tk.Frame):
         self.system_info_text.pack(fill='x', padx=10, pady=10)
         
         tk.Button(
-            info_frame, text='🔄 Refresh Info', bg=ACCENT, fg='white',
+            info_frame, text='Refresh Info', bg=ACCENT, fg='white',
             font=BODY_FONT, command=self.refresh_system_info
         ).pack(pady=(0, 10))
     

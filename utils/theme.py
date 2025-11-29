@@ -27,33 +27,33 @@ ENTRY_HEIGHT = 25
 CARD_PADDING = 20
 SECTION_SPACING = 15
 
-# Icons (Unicode symbols for cross-platform compatibility)
+# Icons (Text symbols for clean interface)
 ICONS = {
-    'parking': '🚗',
-    'user': '👤',
-    'admin': '👨‍💼',
-    'money': '💰',
-    'receipt': '📄',
-    'email': '📧',
-    'settings': '⚙️',
-    'search': '🔍',
-    'filter': '📋',
-    'refresh': '🔄',
-    'export': '📊',
-    'edit': '✏️',
-    'delete': '🗑️',
-    'add': '➕',
-    'save': '💾',
-    'logout': '🔓',
-    'dashboard': '📈',
-    'slots': '🏁',
-    'vehicles': '🚙',
-    'payments': '💳',
-    'reports': '📊',
-    'success': '✅',
-    'error': '❌',
-    'warning': '⚠️',
-    'info': 'ℹ️'
+    'parking': '[P]',
+    'user': '[U]',
+    'admin': '[A]',
+    'money': '[$]',
+    'receipt': '[R]',
+    'email': '[E]',
+    'settings': '[S]',
+    'search': '[?]',
+    'filter': '[F]',
+    'refresh': '[R]',
+    'export': '[X]',
+    'edit': '[E]',
+    'delete': '[D]',
+    'add': '[+]',
+    'save': '[S]',
+    'logout': '[L]',
+    'dashboard': '[DB]',
+    'slots': '[SL]',
+    'vehicles': '[V]',
+    'payments': '[P]',
+    'reports': '[RP]',
+    'success': '[OK]',
+    'error': '[X]',
+    'warning': '[!]',
+    'info': '[i]'
 }
 
 # Animation and timing

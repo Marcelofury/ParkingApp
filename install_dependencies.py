@@ -64,13 +64,13 @@ def main():
     
     for package_key, package_info in packages.items():
         if check_package(package_info['import_name']):
-            print(f"✅ {package_key}: Already installed")
+            print(f"[OK] {package_key}: Already installed")
         else:
-            print(f"❌ {package_key}: Not installed ({package_info['required_for']})")
+            print(f"[X] {package_key}: Not installed ({package_info['required_for']})")
             missing_packages.append(package_info)
     
     if not missing_packages:
-        print("\\n🎉 All optional packages are already installed!")
+        print("\n[OK] All optional packages are already installed!")
         print("\\nYou can run the application with full functionality:")
         print("python main.py")
         return
@@ -98,10 +98,10 @@ def main():
         for package_info in missing_packages:
             print(f"\\nInstalling {package_info['install_name']}...")
             if install_package(package_info['install_name']):
-                print(f"✅ Successfully installed {package_info['install_name']}")
+                print(f"[OK] Successfully installed {package_info['install_name']}")
                 success_count += 1
             else:
-                print(f"❌ Failed to install {package_info['install_name']}")
+                print(f"[X] Failed to install {package_info['install_name']}")
         
         print(f"\\nInstallation complete! {success_count}/{len(missing_packages)} packages installed successfully.")
         
@@ -117,9 +117,9 @@ def main():
             if install_choice in ['y', 'yes']:
                 print(f"Installing {package_info['install_name']}...")
                 if install_package(package_info['install_name']):
-                    print(f"✅ Successfully installed {package_info['install_name']}")
+                    print(f"[OK] Successfully installed {package_info['install_name']}")
                 else:
-                    print(f"❌ Failed to install {package_info['install_name']}")
+                    print(f"[X] Failed to install {package_info['install_name']}")
     
     elif choice == '3':
         print("\\nContinuing without optional packages.")
