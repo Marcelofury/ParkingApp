@@ -1,0 +1,162 @@
+2025-11-29 14:31:25,311 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:35:59,371 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:37:17,972 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:37:20,196 - ParkingApp - INFO - connect:28 - Database connected successfully
+2025-11-29 14:37:20,964 - ParkingApp - INFO - create_tables:109 - Database tables created/verified successfully
+2025-11-29 14:37:21,042 - ParkingApp - INFO - create_default_admin:128 - Default admin user created: admin
+2025-11-29 14:37:21,042 - ParkingApp - INFO - __init__:19 - Database initialized: parking.db
+2025-11-29 14:37:21,043 - ParkingApp - INFO - __init__:11 - UserModel initialized
+2025-11-29 14:37:21,043 - ParkingApp - INFO - __init__:11 - VehicleModel initialized
+2025-11-29 14:37:21,044 - ParkingApp - INFO - __init__:11 - SlotModel initialized
+2025-11-29 14:37:21,045 - ParkingApp - WARNING - build:191 - Login background image not found
+2025-11-29 14:37:21,748 - ParkingApp - WARNING - build:306 - Register background image not found
+2025-11-29 14:37:22,264 - ParkingApp - INFO - __init__:21 - Dashboard initialized
+2025-11-29 14:37:22,739 - ParkingApp - INFO - __init__:21 - Admin dashboard initialized
+2025-11-29 14:37:22,766 - ParkingApp - INFO - __init__:22 - Payments page initialized
+2025-11-29 14:37:22,766 - ParkingApp - INFO - show_page:107 - Switched to page: LoginPage
+2025-11-29 14:37:22,769 - ParkingApp - INFO - __init__:55 - Application initialized
+2025-11-29 14:40:02,943 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:40:03,528 - ParkingApp - INFO - connect:28 - Database connected successfully
+2025-11-29 14:40:03,529 - ParkingApp - INFO - create_tables:109 - Database tables created/verified successfully
+2025-11-29 14:40:03,530 - ParkingApp - INFO - __init__:19 - Database initialized: parking.db
+2025-11-29 14:40:03,530 - ParkingApp - INFO - __init__:11 - UserModel initialized
+2025-11-29 14:40:03,530 - ParkingApp - INFO - __init__:11 - VehicleModel initialized
+2025-11-29 14:40:03,534 - ParkingApp - INFO - __init__:11 - SlotModel initialized
+2025-11-29 14:40:03,558 - ParkingApp - WARNING - build:191 - Login background image not found
+2025-11-29 14:40:04,034 - ParkingApp - WARNING - build:306 - Register background image not found
+2025-11-29 14:40:04,434 - ParkingApp - INFO - __init__:21 - Dashboard initialized
+2025-11-29 14:40:04,792 - ParkingApp - INFO - __init__:21 - Admin dashboard initialized
+2025-11-29 14:40:04,810 - ParkingApp - INFO - __init__:22 - Payments page initialized
+2025-11-29 14:40:04,811 - ParkingApp - INFO - show_page:107 - Switched to page: LoginPage
+2025-11-29 14:40:04,811 - ParkingApp - INFO - __init__:55 - Application initialized
+2025-11-29 14:40:59,521 - ParkingApp - INFO - show_page:107 - Switched to page: LoginPage
+2025-11-29 14:40:59,523 - ParkingApp - INFO - logout_user:134 - User logged out
+2025-11-29 14:41:04,461 - ParkingApp - INFO - refresh:309 - Dashboard refreshed
+2025-11-29 14:41:04,461 - ParkingApp - INFO - show_page:107 - Switched to page: DashboardPage
+2025-11-29 14:41:12,822 - ParkingApp - INFO - close:534 - Database connection closed
+2025-11-29 14:41:12,823 - ParkingApp - INFO - quit_app:158 - Application closed
+2025-11-29 14:41:37,209 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:41:37,520 - ParkingApp - INFO - connect:28 - Database connected successfully
+2025-11-29 14:41:37,521 - ParkingApp - INFO - create_tables:109 - Database tables created/verified successfully
+2025-11-29 14:41:37,521 - ParkingApp - INFO - __init__:19 - Database initialized: parking.db
+2025-11-29 14:41:37,521 - ParkingApp - INFO - __init__:11 - UserModel initialized
+2025-11-29 14:41:37,521 - ParkingApp - INFO - __init__:11 - VehicleModel initialized
+2025-11-29 14:41:37,521 - ParkingApp - INFO - __init__:11 - SlotModel initialized
+2025-11-29 14:41:37,522 - ParkingApp - WARNING - build:191 - Login background image not found
+2025-11-29 14:41:37,623 - ParkingApp - WARNING - build:306 - Register background image not found
+2025-11-29 14:41:37,918 - ParkingApp - INFO - __init__:21 - Dashboard initialized
+2025-11-29 14:41:38,186 - ParkingApp - INFO - __init__:21 - Admin dashboard initialized
+2025-11-29 14:41:38,203 - ParkingApp - INFO - __init__:22 - Payments page initialized
+2025-11-29 14:41:38,204 - ParkingApp - INFO - show_page:107 - Switched to page: LoginPage
+2025-11-29 14:41:38,204 - ParkingApp - INFO - __init__:55 - Application initialized
+2025-11-29 14:41:44,299 - ParkingApp - ERROR - process_payment_dialog:433 - Error processing payment: cannot use geometry manager grid inside .!toplevel.!frame which already has slaves managed by pack
+2025-11-29 14:41:56,303 - ParkingApp - ERROR - show_payment_settings:819 - Error showing payment settings: cannot use geometry manager grid inside .!toplevel3.!frame which already has slaves managed by pack
+2025-11-29 14:42:05,104 - ParkingApp - INFO - close:534 - Database connection closed
+2025-11-29 14:42:05,106 - ParkingApp - INFO - quit_app:158 - Application closed
+2025-11-29 14:42:34,699 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:42:35,119 - ParkingApp - INFO - connect:28 - Database connected successfully
+2025-11-29 14:42:35,120 - ParkingApp - INFO - create_tables:109 - Database tables created/verified successfully
+2025-11-29 14:42:35,120 - ParkingApp - INFO - __init__:19 - Database initialized: parking.db
+2025-11-29 14:42:35,120 - ParkingApp - INFO - __init__:11 - UserModel initialized
+2025-11-29 14:42:35,121 - ParkingApp - INFO - __init__:11 - VehicleModel initialized
+2025-11-29 14:42:35,121 - ParkingApp - INFO - __init__:11 - SlotModel initialized
+2025-11-29 14:42:35,121 - ParkingApp - WARNING - build:191 - Login background image not found
+2025-11-29 14:42:35,249 - ParkingApp - WARNING - build:306 - Register background image not found
+2025-11-29 14:42:35,690 - ParkingApp - INFO - __init__:21 - Dashboard initialized
+2025-11-29 14:42:36,013 - ParkingApp - INFO - __init__:21 - Admin dashboard initialized
+2025-11-29 14:42:36,030 - ParkingApp - INFO - __init__:22 - Payments page initialized
+2025-11-29 14:42:36,030 - ParkingApp - INFO - show_page:107 - Switched to page: LoginPage
+2025-11-29 14:42:36,030 - ParkingApp - INFO - __init__:55 - Application initialized
+2025-11-29 14:45:03,925 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:45:04,650 - ParkingApp - INFO - connect:28 - Database connected successfully
+2025-11-29 14:45:04,650 - ParkingApp - INFO - create_tables:109 - Database tables created/verified successfully
+2025-11-29 14:45:04,651 - ParkingApp - INFO - __init__:19 - Database initialized: parking.db
+2025-11-29 14:45:04,651 - ParkingApp - INFO - __init__:11 - UserModel initialized
+2025-11-29 14:45:04,652 - ParkingApp - INFO - __init__:11 - VehicleModel initialized
+2025-11-29 14:45:04,652 - ParkingApp - INFO - __init__:11 - SlotModel initialized
+2025-11-29 14:45:04,675 - ParkingApp - WARNING - build:191 - Login background image not found
+2025-11-29 14:45:05,201 - ParkingApp - WARNING - build:306 - Register background image not found
+2025-11-29 14:45:05,662 - ParkingApp - INFO - __init__:21 - Dashboard initialized
+2025-11-29 14:45:06,011 - ParkingApp - INFO - __init__:21 - Admin dashboard initialized
+2025-11-29 14:45:06,030 - ParkingApp - INFO - __init__:22 - Payments page initialized
+2025-11-29 14:45:06,031 - ParkingApp - INFO - show_page:107 - Switched to page: LoginPage
+2025-11-29 14:45:06,031 - ParkingApp - INFO - __init__:55 - Application initialized
+2025-11-29 14:45:50,796 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:45:51,637 - ParkingApp - INFO - connect:28 - Database connected successfully
+2025-11-29 14:45:51,638 - ParkingApp - INFO - create_tables:109 - Database tables created/verified successfully
+2025-11-29 14:45:51,639 - ParkingApp - INFO - __init__:19 - Database initialized: parking.db
+2025-11-29 14:45:51,640 - ParkingApp - INFO - __init__:11 - UserModel initialized
+2025-11-29 14:45:51,640 - ParkingApp - INFO - __init__:11 - VehicleModel initialized
+2025-11-29 14:45:51,641 - ParkingApp - INFO - __init__:11 - SlotModel initialized
+2025-11-29 14:45:51,644 - ParkingApp - WARNING - build:197 - Login background image not found
+2025-11-29 14:45:51,855 - ParkingApp - WARNING - build:312 - Register background image not found
+2025-11-29 14:45:52,241 - ParkingApp - INFO - __init__:21 - Dashboard initialized
+2025-11-29 14:45:52,584 - ParkingApp - INFO - __init__:21 - Admin dashboard initialized
+2025-11-29 14:45:52,603 - ParkingApp - INFO - __init__:22 - Payments page initialized
+2025-11-29 14:45:52,603 - ParkingApp - INFO - show_page:113 - Switched to page: LoginPage
+2025-11-29 14:45:52,603 - ParkingApp - INFO - __init__:61 - Application initialized
+2025-11-29 14:46:00,930 - ParkingApp - INFO - show_page:113 - Switched to page: LoginPage
+2025-11-29 14:46:00,932 - ParkingApp - INFO - logout_user:140 - User logged out
+2025-11-29 14:50:27,864 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:50:28,166 - ParkingApp - INFO - connect:28 - Database connected successfully
+2025-11-29 14:50:28,167 - ParkingApp - INFO - create_tables:109 - Database tables created/verified successfully
+2025-11-29 14:50:28,168 - ParkingApp - INFO - __init__:19 - Database initialized: parking.db
+2025-11-29 14:50:28,170 - ParkingApp - INFO - __init__:11 - UserModel initialized
+2025-11-29 14:50:28,176 - ParkingApp - INFO - __init__:11 - VehicleModel initialized
+2025-11-29 14:50:28,176 - ParkingApp - INFO - __init__:11 - SlotModel initialized
+2025-11-29 14:50:28,177 - ParkingApp - WARNING - build:197 - Login background image not found
+2025-11-29 14:50:28,344 - ParkingApp - WARNING - build:312 - Register background image not found
+2025-11-29 14:50:28,922 - ParkingApp - INFO - __init__:21 - Dashboard initialized
+2025-11-29 14:50:29,474 - ParkingApp - INFO - __init__:21 - Admin dashboard initialized
+2025-11-29 14:50:29,509 - ParkingApp - INFO - __init__:22 - Payments page initialized
+2025-11-29 14:50:29,510 - ParkingApp - INFO - show_page:113 - Switched to page: LoginPage
+2025-11-29 14:50:29,510 - ParkingApp - INFO - __init__:61 - Application initialized
+2025-11-29 14:50:39,453 - ParkingApp - INFO - close:534 - Database connection closed
+2025-11-29 14:50:39,454 - ParkingApp - INFO - quit_app:164 - Application closed
+2025-11-29 14:59:20,008 - ParkingApp - INFO - setup_logger:52 - Logger initialized
+2025-11-29 14:59:20,417 - ParkingApp - INFO - connect:28 - Database connected successfully
+2025-11-29 14:59:20,424 - ParkingApp - INFO - create_tables:109 - Database tables created/verified successfully
+2025-11-29 14:59:20,441 - ParkingApp - INFO - __init__:19 - Database initialized: parking.db
+2025-11-29 14:59:20,443 - ParkingApp - INFO - __init__:11 - UserModel initialized
+2025-11-29 14:59:20,444 - ParkingApp - INFO - __init__:11 - VehicleModel initialized
+2025-11-29 14:59:20,444 - ParkingApp - INFO - __init__:11 - SlotModel initialized
+2025-11-29 14:59:20,448 - ParkingApp - INFO - create_pages:97 - Creating LoginPage...
+2025-11-29 14:59:20,450 - ParkingApp - WARNING - build:231 - Login background image not found
+2025-11-29 14:59:20,671 - ParkingApp - INFO - create_pages:100 - Creating RegisterPage...
+2025-11-29 14:59:20,672 - ParkingApp - WARNING - build:346 - Register background image not found
+2025-11-29 14:59:20,792 - ParkingApp - INFO - create_pages:103 - Creating DashboardPage...
+2025-11-29 14:59:21,195 - ParkingApp - INFO - __init__:21 - Dashboard initialized
+2025-11-29 14:59:21,195 - ParkingApp - INFO - create_pages:106 - Creating AdminPage...
+2025-11-29 14:59:21,505 - ParkingApp - INFO - __init__:21 - Admin dashboard initialized
+2025-11-29 14:59:21,505 - ParkingApp - INFO - create_pages:109 - Creating PaymentsPage...
+2025-11-29 14:59:21,523 - ParkingApp - INFO - __init__:22 - Payments page initialized
+2025-11-29 14:59:21,523 - ParkingApp - INFO - create_pages:115 - Page LoginPage hidden
+2025-11-29 14:59:21,523 - ParkingApp - INFO - create_pages:115 - Page RegisterPage hidden
+2025-11-29 14:59:21,523 - ParkingApp - INFO - create_pages:115 - Page DashboardPage hidden
+2025-11-29 14:59:21,524 - ParkingApp - INFO - create_pages:115 - Page AdminPage hidden
+2025-11-29 14:59:21,524 - ParkingApp - INFO - create_pages:115 - Page PaymentsPage hidden
+2025-11-29 14:59:21,524 - ParkingApp - INFO - __init__:65 - Starting app - current_user: None
+2025-11-29 14:59:21,524 - ParkingApp - INFO - show_page:147 - Switched to page: LoginPage
+2025-11-29 14:59:21,524 - ParkingApp - INFO - __init__:68 - Application initialized
+2025-11-29 14:59:27,358 - ParkingApp - INFO - show_page:147 - Switched to page: RegisterPage
+2025-11-29 15:00:15,929 - ParkingApp - INFO - create_user:146 - User created: butera
+2025-11-29 15:00:15,933 - ParkingApp - INFO - show_page:147 - Switched to page: LoginPage
+2025-11-29 15:00:15,933 - ParkingApp - INFO - do_register:459 - New user registered: butera
+2025-11-29 15:00:31,042 - ParkingApp - WARNING - validate_user:172 - Failed login attempt: butera
+2025-11-29 15:00:50,086 - ParkingApp - INFO - validate_user:170 - User logged in: butera
+2025-11-29 15:00:50,092 - ParkingApp - INFO - refresh:309 - Dashboard refreshed
+2025-11-29 15:00:50,092 - ParkingApp - INFO - show_page:147 - Switched to page: DashboardPage
+2025-11-29 15:00:50,095 - ParkingApp - INFO - refresh:309 - Dashboard refreshed
+2025-11-29 15:01:11,496 - ParkingApp - INFO - get_free_slot_for_type:307 - Free slot search for Car: Not found
+2025-11-29 15:01:20,097 - ParkingApp - INFO - refresh:309 - Dashboard refreshed
+2025-11-29 15:01:23,078 - ParkingApp - INFO - refresh:284 - Payments page refreshed
+2025-11-29 15:01:23,079 - ParkingApp - INFO - show_page:147 - Switched to page: PaymentsPage
+2025-11-29 15:01:32,258 - ParkingApp - INFO - refresh:309 - Dashboard refreshed
+2025-11-29 15:01:32,259 - ParkingApp - INFO - show_page:147 - Switched to page: DashboardPage
+2025-11-29 15:01:36,115 - ParkingApp - INFO - refresh:284 - Payments page refreshed
+2025-11-29 15:01:36,116 - ParkingApp - INFO - show_page:147 - Switched to page: PaymentsPage
+2025-11-29 15:01:38,572 - ParkingApp - INFO - refresh:309 - Dashboard refreshed
+2025-11-29 15:01:38,573 - ParkingApp - INFO - show_page:147 - Switched to page: DashboardPage
+2025-11-29 15:01:50,100 - ParkingApp - INFO - refresh:309 - Dashboard refreshed
+2025-11-29 15:02:13,707 - ParkingApp - INFO - close:534 - Database connection closed
+2025-11-29 15:02:13,708 - ParkingApp - INFO - quit_app:198 - Application closed
